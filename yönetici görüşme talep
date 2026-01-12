@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yönetici Görüşme Formu</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #ffffff; padding: 20px; margin: 0; }
+        .container { max-width: 600px; margin: 0 auto; }
+        h2 { color: #333; border-bottom: 2px solid #e30613; padding-bottom: 10px; margin-top: 0; }
+        .alert { background-color: #fff3cd; color: #856404; padding: 10px; border-radius: 4px; font-size: 13px; margin-bottom: 20px; border-left: 4px solid #ffeeba; }
+        .form-group { margin-bottom: 15px; }
+        label { display: block; font-weight: 600; margin-bottom: 5px; color: #444; }
+        input, select, textarea { width: 100%; padding: 12px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; font-size: 14px; transition: border 0.3s; }
+        input:focus, select:focus, textarea:focus { border-color: #e30613; outline: none; }
+        button { background-color: #e30613; color: white; border: none; padding: 15px; width: 100%; font-size: 16px; font-weight: bold; border-radius: 4px; cursor: pointer; transition: background 0.3s; }
+        button:hover { background-color: #c20510; }
+        a { text-decoration: none !important; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Yönetici ile Görüşme Talebi</h2>
+        <div class="alert">⚠️ Lütfen tüm alanları eksiksiz doldurunuz.</div>
+
+        <form action="https://formsubmit.co/bc04465@gmail.com" method="POST">
+            
+            <input type="hidden" name="_subject" value="Yeni Yönetici Görüşme Talebi!">
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_template" value="table">
+            <input type="hidden" name="_next" value="https://saglik.gov.tr"> 
+
+            <div class="form-group">
+                <label>Adınız Soyadınız</label>
+                <input type="text" name="Ad_Soyad" placeholder="Adınızı yazınız" required>
+            </div>
+
+            <div class="form-group">
+                <label>E-Posta Adresiniz</label>
+                <input type="email" name="Email" placeholder="ornek@saglik.gov.tr" required>
+            </div>
+
+            <div class="form-group">
+                <label>Cep Telefonu</label>
+                <input type="tel" name="Telefon" placeholder="05xx xxx xx xx" required>
+            </div>
+
+            <div class="form-group">
+                <label>Görüşülecek Yönetici</label>
+                <select name="Yonetici">
+                    <option value="Bashekim">Başhekim</option>
+                    <option value="Idari_Mali_Mudur">İdari ve Mali İşler Müdürü</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Görüşme Konusu</label>
+                <textarea name="Mesaj" rows="5" placeholder="Mesajınızı buraya yazınız..." required></textarea>
+            </div>
+
+            <button type="submit">TALEBİ GÖNDER</button>
+        </form>
+    </div>
+</body>
+</html>
